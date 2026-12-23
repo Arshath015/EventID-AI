@@ -34,3 +34,6 @@ All notable changes to this project are documented here.
 
 ### 2026-11-05
 - Verified build/tooling configuration is current.
+
+### 2026-12-23
+- Documentation pass for clarity and consistency.
